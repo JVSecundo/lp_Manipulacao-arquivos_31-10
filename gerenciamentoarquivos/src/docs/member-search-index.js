@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"<Unnamed>","c":"GerenciadorDeArquivo","l":"excluir()"},{"p":"<Unnamed>","c":"GerenciadorDeArquivo","l":"existe()"},{"p":"<Unnamed>","c":"GerenciadorDeArquivo","l":"GerenciadorDeArquivo(String)","u":"%3Cinit%3E(java.lang.String)"},{"p":"<Unnamed>","c":"GerenciadorDeArquivo","l":"lerConteudo()"}];updateSearchResults();
